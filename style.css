@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 body{
     text-align: center;
     background-color: black;
@@ -12,3 +13,205 @@ h1{
 nav{
     color: red;
 }
+=======
+*{
+    text-align: center;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f6f9;
+    color: #333;
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+    text-align: center;
+}
+
+
+
+body > div:first-child {
+    background-color: #102b50;
+    padding: 20px;
+}
+
+body > div:first-child a {
+    color: white;
+    text-decoration: none;
+    font-size: 25px;
+    font-weight: bold;
+}
+
+
+#hi {
+    background-color: white;
+    padding: 15px;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    padding: 0;
+}
+
+.nav-links a {
+    color: #102b50;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.nav-links a:hover {
+    color: #007bff;
+}
+
+
+
+hr {
+    border: none;
+    height: 2px;
+    background-color: #dce3eb;
+    margin: 20px 0;
+}
+
+
+
+h1 {
+    color: #102b50;
+    font-size: 35px;
+    margin: 25px;
+}
+
+h2 {
+    color: #102b50;
+    font-size: 24px;
+    margin: 20px;
+}
+
+h3 {
+    color: #007bff;
+    font-size: 22px;
+}
+
+p {
+    color: #666;
+    font-size: 16px;
+    margin: 15px 25px;
+}
+
+
+body > div:nth-of-type(3) {
+    padding: 20px;
+}
+
+body > div:nth-of-type(3) span {
+    color: #007bff;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+
+
+a {
+    transition: 0.3s;
+}
+
+h2 + a {
+    color: #007bff;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+h2 + a:hover {
+    color: #102b50;
+}
+
+
+
+body > a,
+ul:not(.nav-links) + a {
+    display: inline-block;
+    background-color: #007bff;
+    color: white;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 5px;
+    margin: 15px;
+    font-weight: bold;
+}
+
+
+
+ul:not(.nav-links) {
+    list-style: none;
+    padding: 15px;
+}
+
+ul:not(.nav-links) li {
+    margin: 12px;
+    color: #444;
+}
+
+
+
+body > h1:last-of-type {
+    background-color: #102b50;
+    color: white;
+    padding: 30px;
+    margin: 30px 0 0;
+}
+
+body > h1:last-of-type ~ p,
+body > h1:last-of-type ~ h2,
+body > h1:last-of-type ~ ul {
+    background-color: #102b50;
+    color: white;
+    margin: 0;
+    padding: 15px;
+}
+
+body > h1:last-of-type ~ p {
+    color: #dce3eb;
+}
+
+body > h1:last-of-type ~ ul a {
+    color: #dce3eb;
+    text-decoration: none;
+}
+
+body > h1:last-of-type ~ ul a:hover {
+    color: #38bdf8;
+}
+
+body > h1:last-of-type ~ hr {
+    background-color: #52657d;
+}
+
+
+
+@media (max-width: 768px) {
+
+    .nav-links {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    h1 {
+        font-size: 27px;
+    }
+
+    h2 {
+        font-size: 21px;
+    }
+
+    p {
+        margin: 15px;
+    }
+
+    body > div:first-child {
+        padding: 15px;
+    }
+}
+```
+>>>>>>> 09533239c3aac600cb35d9c7e7151f75c91b3d44
